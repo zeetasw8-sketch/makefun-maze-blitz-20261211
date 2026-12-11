@@ -1,3 +1,4 @@
+# Maze Blitz solver: bit-parallel BFS over a big-int bitmask.
 from os import listdir
 
 # '.'(46), 'E'(69), 'S'(83) -> '1'; everything else -> '0'
